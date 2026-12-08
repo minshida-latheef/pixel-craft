@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelCraft | Pixel Art Sketchpad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>PixelCraft</h1>
+
+    <div class="toolbar">
+      <input type="color" id="color-picker" value="#38bdf8" title="Pick Color">
+      <button id="eraser-btn" class="tool-btn">Eraser</button>
+      <button id="grid-btn" class="tool-btn active">Grid</button>
+      <button id="clear-btn" class="tool-btn danger">Clear</button>
+    </div>
+
+    <div id="canvas" class="canvas show-grid"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
