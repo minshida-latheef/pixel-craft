@@ -16,7 +16,7 @@ A lightweight, dark-mode 16×16 pixel art sketchpad built with vanilla HTML, CSS
 
 \- \*\*One-Click Clear:\*\* Reset the entire canvas anytime.
 
-
+[click to view]( https://minshida-latheef.github.io/pixel-craft/)
 
 \## Getting Started
 
